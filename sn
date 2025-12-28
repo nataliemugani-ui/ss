@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+  <meta charset="UTF-8">
+  <title> רק כדי להעלות לך חיוך :)</title>
+</head>
+<body>
+  <script>
+    alert(" רק כדי להעלות לך חיוך :)");
+  </script>
+</body>
+</html>
